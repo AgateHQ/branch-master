@@ -1,2 +1,5 @@
 # Keep the published design token asset byte-for-byte.
 styles/tokens.css
+
+# Preserve the upstream Cloudflare skill files.
+/.agents/skills/security-audit/
